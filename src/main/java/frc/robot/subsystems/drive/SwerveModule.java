@@ -92,11 +92,11 @@ public class SwerveModule {
         // direction of travel that can occur when modules change direction. Results in smoother driving.
         desiredState.cosineScale(encoderRotation);
 
-        // Calculate the drive output from the drive PID controller.
+        // Calculate the drive motor output from the drive PID controller.
         final double driveOutput = drivePIDController.calculate(driveEncoder.getRate(), desiredState.speedMetersPerSecond);
         final double calculatedDriveFeedforward = driveFeedforward.calculate(desiredState.speedMetersPerSecond);
 
-        // Calculate the turning motor output from the turning PID controller.
+        // Calculate the steer motor output from the steer PID controller.
         final double steerOutput = steerPIDController.calculate(steerEncoder.getDistance(), desiredState.angle.getRadians());
         final double calculatedSteerFeedForward = steerFeedforward.calculate(steerPIDController.getSetpoint().velocity);
 
