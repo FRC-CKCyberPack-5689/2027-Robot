@@ -1,6 +1,7 @@
 package frc.robot;
 
 import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
+import frc.robot.commands.drive.JoystickDrive;
 import frc.robot.subsystems.drive.SwerveSubsystem;
 
 /**
@@ -23,6 +24,6 @@ public class RobotContainer {
 
     // Map the controller to the robot
     private void configureBindings() {
-        //driveTrain.setDefaultCommand()
+        driveTrain.setDefaultCommand(new JoystickDrive());
     }
 }

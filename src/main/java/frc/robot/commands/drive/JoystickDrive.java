@@ -1,26 +1,17 @@
 package frc.robot.commands.drive;
 
 import edu.wpi.first.math.MathUtil;
-import edu.wpi.first.math.filter.SlewRateLimiter;
 import edu.wpi.first.wpilibj2.command.Command;
 import frc.robot.RobotContainer;
 import frc.robot.Constants.DriveConstants;
 import frc.robot.Constants.FieldConstants;
 
 public class JoystickDrive extends Command {
-    private double speedX;
-    private double speedY;
-    private double rotation;
-
     public JoystickDrive() {
-        //addRequirements(RobotContainer.driveTrain);
+        addRequirements(RobotContainer.driveTrain);
     }
 
     public void initialize() {
-        // Reset inputs when this command is scheduled.
-        speedX = 0;
-        speedY = 0;
-        rotation = 0;
     }
 
     @Override

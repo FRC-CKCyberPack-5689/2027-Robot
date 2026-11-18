@@ -20,9 +20,9 @@ public class Robot extends TimedRobot {
     private final RobotContainer robotContainer;
 
     /**
-   * This function is run when the robot is first started up and should be used for any
-   * initialization code.
-   */
+    * This function is run when the robot is first started up and should be used for any
+    * initialization code.
+    */
     public Robot() {
         robotContainer = new RobotContainer();
     }
